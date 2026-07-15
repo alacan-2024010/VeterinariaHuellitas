@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="448.0" prefWidth="1204.0" styleClass="anchorPane5" stylesheets="@../resource/VeterinariaHuellitasCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.ProveedorController">
+   <children>
+      <ImageView fitHeight="200.0" fitWidth="150.0" layoutX="136.0" layoutY="124.0" opacity="0.47">
+         <image>
+            <Image url="@../image/Kit.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnRegresar" layoutX="7.0" layoutY="8.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar4">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="391.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Proveedores" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tblProveedor" layoutX="403.0" layoutY="123.0" prefHeight="202.0" prefWidth="788.0">
+         <columns>
+            <TableColumn fx:id="colCodigoProveedor" prefWidth="97.0" text="Codigo Proveedor" />
+            <TableColumn fx:id="colNombreProveedor" prefWidth="197.0" text="Nombre" />
+            <TableColumn fx:id="colDireccionProveedor" prefWidth="201.0" text="Dirección" />
+            <TableColumn fx:id="colTelefonoProveedor" prefWidth="101.0" text="Teléfono" />
+            <TableColumn fx:id="colCorreoProveedor" prefWidth="184.0" text="Correo" />
+         </columns>
+         <styleClass>
+            <String fx:value="tableView" />
+            <String fx:value="tableView5" />
+         </styleClass>
+      </TableView>
+      <Label alignment="CENTER" layoutX="498.0" layoutY="81.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoProveedor" alignment="CENTER" layoutX="722.0" layoutY="77.0" opacity="0.6" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <Button layoutX="428.0" layoutY="364.0" mnemonicParsing="false" onAction="#buttonBuscar" prefHeight="66.0" prefWidth="150.0" styleClass="buttonAgregarEmpleado" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="37.0">
+               <image>
+                  <Image url="@../image/contrato.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="618.0" layoutY="364.0" mnemonicParsing="false" onAction="#buttonEditarProveedor" prefHeight="66.0" prefWidth="150.0" styleClass="buttonAgregarEmpleado" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="39.0" fitWidth="40.0">
+               <image>
+                  <Image url="@../image/Actualizar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="806.0" layoutY="364.0" mnemonicParsing="false" onAction="#buttonEliminarProveedor" prefHeight="66.0" prefWidth="150.0" styleClass="buttonAgregarEmpleado" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="34.0" fitWidth="36.0">
+               <image>
+                  <Image url="@../image/Eliminar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="249.0" layoutY="364.0" mnemonicParsing="false" onAction="#buttonAgregarProveedor" prefHeight="66.0" prefWidth="150.0" styleClass="buttonAgregarEmpleado" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="38.0" fitWidth="37.0">
+               <image>
+                  <Image url="@../image/proveedores.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="50.0" layoutY="137.0" prefHeight="34.0" prefWidth="161.0" text="Nombre del Proveedor:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="50.0" layoutY="183.0" prefHeight="34.0" prefWidth="161.0" text="Dirección:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="50.0" layoutY="224.0" prefHeight="34.0" prefWidth="161.0" text="Teléfono:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="50.0" layoutY="269.0" prefHeight="34.0" prefWidth="161.0" text="Correo:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtNombreProveedor" alignment="CENTER" layoutX="211.0" layoutY="137.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField fx:id="txtDireccionProveedor" alignment="CENTER" layoutX="211.0" layoutY="183.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField fx:id="txtCorreoProveedor" alignment="CENTER" layoutX="211.0" layoutY="269.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField fx:id="txtTelefonoProveedor" alignment="CENTER" layoutX="211.0" layoutY="224.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" promptText="12345678" styleClass="input" />
+      <ImageView fitHeight="128.0" fitWidth="112.0" layoutX="1084.0" layoutY="333.0">
+         <image>
+            <Image url="@../image/Transporte.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="97.0" fitWidth="96.0" layoutX="25.0" layoutY="337.0">
+         <image>
+            <Image url="@../image/gestion.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="814.0" layoutY="70.0" mnemonicParsing="false" onAction="#buttonLimpiar" prefHeight="43.0" prefWidth="130.0" styleClass="buttonAgregarEmpleado" text="Limpiar" textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="22.0" fitWidth="20.0">
+               <image>
+                  <Image url="@../image/goma-de-borrar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fitHeight="143.0" fitWidth="171.0" layoutX="1025.0" layoutY="27.0">
+         <image>
+            <Image url="@../image/Perro.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

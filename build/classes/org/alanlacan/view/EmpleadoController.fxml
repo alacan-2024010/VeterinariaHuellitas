@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="534.0" prefWidth="907.0" styleClass="anchorPane5" stylesheets="@../resource/VeterinariaCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.EmpleadoController">
+   <children>
+      <Button fx:id="btnRegresar" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar4">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="242.0" layoutY="14.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Empleados" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <TableView layoutX="338.0" layoutY="141.0" prefHeight="253.0" prefWidth="545.0" styleClass="tableView">
+         <columns>
+            <TableColumn prefWidth="105.0" text="Codigo del Empleado" />
+            <TableColumn prefWidth="90.0" text="Nombre" />
+            <TableColumn text="Apellido" />
+            <TableColumn prefWidth="92.0" text="Cargo" />
+            <TableColumn prefWidth="75.0" text="Teléfono" />
+            <TableColumn prefWidth="108.0" text="Correo" />
+         </columns>
+      </TableView>
+      <Label alignment="CENTER" layoutX="338.0" layoutY="104.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="547.0" layoutY="100.0" opacity="0.6" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <ImageView fitHeight="189.0" fitWidth="181.0" layoutX="712.0" layoutY="14.0">
+         <image>
+            <Image url="@../image/Perro.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="134.0" fitWidth="144.0" layoutX="763.0" layoutY="400.0">
+         <image>
+            <Image url="@../image/Veterinaria.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="171.0" fitWidth="181.0" layoutX="82.0" layoutY="182.0" opacity="0.15">
+         <image>
+            <Image url="@../image/Salud.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="10.0" layoutY="167.0" prefHeight="34.0" prefWidth="162.0" text="Nombre del Empleado:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="10.0" layoutY="208.0" prefHeight="34.0" prefWidth="162.0" text="Apellido del Empleado:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="10.0" layoutY="249.0" prefHeight="34.0" prefWidth="162.0" text="Cargo:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="10.0" layoutY="292.0" prefHeight="34.0" prefWidth="162.0" text="Teléfono del Empleado:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="10.0" layoutY="334.0" prefHeight="34.0" prefWidth="162.0" text="Correo del Empleado:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="172.0" layoutY="167.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField alignment="CENTER" layoutX="172.0" layoutY="208.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField alignment="CENTER" layoutX="172.0" layoutY="249.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <TextField alignment="CENTER" layoutX="172.0" layoutY="292.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" promptText="12345678" styleClass="input" />
+      <TextField alignment="CENTER" layoutX="172.0" layoutY="334.0" opacity="0.6" prefHeight="35.0" prefWidth="137.0" styleClass="input" />
+      <ImageView fitHeight="134.0" fitWidth="128.0" layoutY="400.0">
+         <image>
+            <Image url="@../image/VeterinarioAnimado.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="309.0" layoutY="448.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarProveedor" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="476.0" layoutY="448.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarProveedor" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="647.0" layoutY="448.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarProveedor" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="135.0" layoutY="448.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarProveedor" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

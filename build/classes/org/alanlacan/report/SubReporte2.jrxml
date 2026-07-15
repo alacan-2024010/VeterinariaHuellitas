@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="SubReporte2" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="ed505ff3-bf50-4dd5-af4d-6370e4286482">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="codigoE" class="java.lang.Integer"/>
+	<queryString>
+		<![CDATA[call sp_BuscarEmpleados($P{codigoE});
+]]>
+	</queryString>
+	<field name="codigoEmpleado" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nombreEmpleado" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="apellidoEmpleado" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="cargo" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="telefonoEmpleado" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="correoEmpleado" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<columnHeader>
+		<band height="120" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="34" width="110" height="20" uuid="f99cbe05-453c-4132-bf8a-a6485dd33431"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Codigo Empleado: ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="54" width="110" height="20" uuid="b4ba98fb-3ef3-4a61-82b2-fda9b673cb26"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Empleado:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="74" width="110" height="20" uuid="75862c5a-3599-421d-8551-0178b123324d"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Telefono Empleado:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="0" width="456" height="20" uuid="1073d316-8762-44a1-9524-2f40c0833937"/>
+				<textElement>
+					<font size="13" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Facturada por:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="131" y="34" width="346" height="20" uuid="dbe22de7-0a37-41b5-80f5-4faa8ff33240"/>
+				<textFieldExpression><![CDATA[$F{codigoEmpleado}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="131" y="54" width="346" height="20" uuid="3adbd8f6-a3bf-4e3f-ac60-20badd58890e"/>
+				<textFieldExpression><![CDATA[$F{nombreEmpleado}+ ' '+ $F{apellidoEmpleado}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="129" y="74" width="346" height="20" uuid="5f29a02a-a4c1-4d45-a281-6b3eaec1d9ec"/>
+				<textFieldExpression><![CDATA[$F{telefonoEmpleado}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch"/>
+	</detail>
+</jasperReport>

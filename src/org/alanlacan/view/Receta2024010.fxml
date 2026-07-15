@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="538.0" prefWidth="1235.0" styleClass="anchorPane2" stylesheets="@../resource/VeterinariaHuellitasCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.RecetaController">
+   <children>
+      <ImageView fitHeight="182.0" fitWidth="171.0" layoutX="84.0" layoutY="173.0" opacity="0.16">
+         <image>
+            <Image url="@../image/receta.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="417.0" layoutY="14.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Recetas" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="8.0" layoutY="125.0" prefHeight="34.0" prefWidth="153.0" text="Dosis:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtDosis" alignment="CENTER" layoutX="169.0" layoutY="125.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="173.0" prefHeight="34.0" prefWidth="153.0" text="Frecuencia:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtFrecuencia" alignment="CENTER" layoutX="169.0" layoutY="173.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="216.0" prefHeight="34.0" prefWidth="153.0" text="Duración:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtDuracionDia" alignment="CENTER" layoutX="169.0" layoutY="216.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" promptText="En Días" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="264.0" prefHeight="34.0" prefWidth="153.0" text="Indicaciones:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtIndicaciones" alignment="CENTER" layoutX="169.0" layoutY="264.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="309.0" prefHeight="34.0" prefWidth="153.0" text="Codigo Consulta:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoConsulta" alignment="CENTER" layoutX="169.0" layoutY="309.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="358.0" prefHeight="34.0" prefWidth="153.0" text="Codigo Medicamento:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoMedicamento" alignment="CENTER" layoutX="169.0" layoutY="358.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <TableView fx:id="tblReceta" layoutX="318.0" layoutY="163.0" prefHeight="237.0" prefWidth="910.0">
+         <columns>
+            <TableColumn fx:id="colCodigoReceta" prefWidth="79.0" text="Codigo Receta" />
+            <TableColumn fx:id="colDosis" prefWidth="177.0" text="Dosis" />
+            <TableColumn fx:id="colFrecuencia" prefWidth="101.0" text="Frecuencia" />
+            <TableColumn fx:id="colDuracionDia" prefWidth="64.0" text="Duración" />
+            <TableColumn fx:id="colIndicaciones" prefWidth="283.0" text="Indicaciones" />
+            <TableColumn fx:id="colCodigoConsulta" prefWidth="89.0" text="Codigo Consulta" />
+            <TableColumn fx:id="colCodigoMedicamento" prefWidth="108.0" text="Codigo Medicamento" />
+         </columns>
+         <styleClass>
+            <String fx:value="tableView" />
+            <String fx:value="tableView2" />
+         </styleClass>
+      </TableView>
+      <Label alignment="CENTER" layoutX="500.0" layoutY="112.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoReceta" alignment="CENTER" layoutX="709.0" layoutY="108.0" opacity="0.6" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <ImageView fitHeight="157.0" fitWidth="171.0" layoutX="1057.0" layoutY="56.0">
+         <image>
+            <Image url="@../image/Perro.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="341.0" layoutY="437.0" mnemonicParsing="false" onAction="#buttonBuscar" prefHeight="67.0" prefWidth="153.0" styleClass="buttonAgendarReceta" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="43.0" fitWidth="38.0">
+               <image>
+                  <Image url="@../image/ListarReceta.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="534.0" layoutY="437.0" mnemonicParsing="false" onAction="#buttonEditarReceta" prefHeight="67.0" prefWidth="153.0" styleClass="buttonAgendarReceta" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="39.0" fitWidth="42.0">
+               <image>
+                  <Image url="@../image/Actualizar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="732.0" layoutY="437.0" mnemonicParsing="false" onAction="#buttonEliminarReceta" prefHeight="67.0" prefWidth="153.0" styleClass="buttonAgendarReceta" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="38.0" fitWidth="34.0">
+               <image>
+                  <Image url="@../image/Eliminar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="144.0" layoutY="437.0" mnemonicParsing="false" onAction="#buttonAgregarReceta" prefHeight="67.0" prefWidth="153.0" styleClass="buttonAgendarReceta" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="46.0" fitWidth="45.0">
+               <image>
+                  <Image url="@../image/recetas.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fitHeight="111.0" fitWidth="115.0" layoutX="1100.0" layoutY="417.0">
+         <image>
+            <Image url="@../image/RecetaVeterinaria.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="88.0" fitWidth="96.0" layoutX="22.0" layoutY="429.0">
+         <image>
+            <Image url="@../image/boligrafo.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="790.0" layoutY="101.0" mnemonicParsing="false" onAction="#buttonLimpiar" prefHeight="49.0" prefWidth="132.0" styleClass="buttonAgendarReceta" text="Limpiar" textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="27.0" fitWidth="26.0">
+               <image>
+                  <Image url="@../image/goma-de-borrar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnRegresar" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar3">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnReporte" layoutX="928.0" layoutY="437.0" mnemonicParsing="false" onAction="#generarReporte" prefHeight="67.0" prefWidth="150.0" styleClass="buttonAgendarReceta" text="Imprimir" textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="37.0" fitWidth="38.0">
+               <image>
+                  <Image url="@../image/impresora.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

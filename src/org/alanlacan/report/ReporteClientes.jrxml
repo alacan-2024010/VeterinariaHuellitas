@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteClientes" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0bb82461-a438-4913-a31a-ed94b067f08a">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="48"/>
+	<parameter name="hojaMembretada" class="java.io.InputStream"/>
+	<queryString>
+		<![CDATA[call sp_ListarClientesImprimir();]]>
+	</queryString>
+	<field name="Codigo" class="java.lang.Integer"/>
+	<field name="Nombre Completo" class="java.lang.String"/>
+	<field name="Telefono" class="java.lang.String"/>
+	<field name="Dirección" class="java.lang.String"/>
+	<field name="Fecha Registro" class="java.sql.Date"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="570" height="752" uuid="86cecd5b-451f-4a61-b75a-4bc08fb5caf8"/>
+				<imageExpression><![CDATA[$P{hojaMembretada}]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="180" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="76" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="26" splitType="Stretch">
+			<staticText>
+				<reportElement x="13" y="0" width="114" height="20" uuid="44576537-18c5-4115-a61f-db50c3708123"/>
+				<textElement>
+					<font fontName="SansSerif" size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Codigo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="98" y="0" width="114" height="20" uuid="5431cd1c-29ee-4145-95f7-b224bbe785ba"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Nombre Completo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="228" y="0" width="114" height="20" uuid="a8d8b323-feba-4207-b549-0c5776860a9b"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Telefono]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="304" y="0" width="174" height="20" uuid="4c253ae8-ca05-4fcc-8579-5b4a7fb6654c"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Dirección]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="478" y="0" width="92" height="20" uuid="5dd7dc42-13d3-4140-8be9-25e76b30a0ac"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Fecha Registro]]></text>
+			</staticText>
+			<line>
+				<reportElement x="13" y="21" width="557" height="1" uuid="e7ddfeca-68cd-4674-920a-139f8a0cfa8c"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="21" splitType="Stretch">
+			<textField>
+				<reportElement x="13" y="1" width="64" height="20" uuid="745dcef6-2709-409a-9ec3-1d2d1cc1a54e"/>
+				<textElement>
+					<font fontName="Arial" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Codigo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="98" y="1" width="114" height="20" uuid="b561ffab-dcf2-43f3-8dd7-8d0c31de7618"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nombre Completo}]]></textFieldExpression>
+			</textField>
+			<textField pattern="MM/dd/yyyy">
+				<reportElement x="478" y="1" width="92" height="20" uuid="9da44ed8-5b42-43e9-8de9-f363ef3997f6"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Fecha Registro}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="228" y="1" width="114" height="20" uuid="4ac2770e-4f30-4665-9dd1-a59951dab286"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Telefono}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="304" y="0" width="163" height="21" uuid="c683c8fe-28fb-41f9-a6dd-94406ed13873"/>
+				<textElement>
+					<font fontName="Arial" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Dirección}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

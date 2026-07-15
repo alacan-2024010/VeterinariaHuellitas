@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteDosImprimir" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="758be195-f11e-4417-9bb3-5dfbe503b290">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="95"/>
+	<parameter name="hojaMembretada" class="java.io.InputStream"/>
+	<queryString>
+		<![CDATA[call sp_SegundoReporteImprimir();]]>
+	</queryString>
+	<field name="Vacuna" class="java.lang.String"/>
+	<field name="Fecha de Vacunación" class="java.sql.Date"/>
+	<field name="Veterinario" class="java.lang.String"/>
+	<field name="Mascota" class="java.lang.String"/>
+	<field name="Cliente" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="92365709-357a-46d8-9175-890c0106ca73"/>
+				<imageExpression><![CDATA[$P{hojaMembretada}]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="83" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="163" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="28" splitType="Stretch">
+			<staticText>
+				<reportElement x="10" y="0" width="114" height="20" uuid="93d0b0c8-46bb-41a2-a69d-0b0ebfd2f5e6"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Vacuna]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="112" y="0" width="126" height="20" uuid="dc2c7217-247b-4085-84fe-1605a7d46de1"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Fecha de Vacunación]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="250" y="0" width="114" height="20" uuid="c1abb2b3-3340-40e9-a8cd-c7352c739941"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Veterinario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="364" y="0" width="114" height="20" uuid="b4fd48ff-9173-4252-a63c-51b129b3f84f"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="476" y="0" width="94" height="20" uuid="fbb1194b-438e-4a84-a300-09a9e9f9e0fa"/>
+				<textElement>
+					<font size="12" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Cliente]]></text>
+			</staticText>
+			<line>
+				<reportElement x="10" y="20" width="546" height="1" uuid="8d0edfe6-9c4a-490b-826e-d1042604f883"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="21" splitType="Stretch">
+			<textField>
+				<reportElement x="10" y="0" width="114" height="20" uuid="98ba44ff-33f9-4114-ad73-dbe434f1d1fe"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Vacuna}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="124" y="0" width="126" height="20" uuid="17466ba3-6f79-481b-85b9-0e85d957f16a"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Fecha de Vacunación}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="364" y="1" width="114" height="20" uuid="05cea04e-218f-4512-aa00-4af30ffc6c6b"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="478" y="0" width="92" height="20" uuid="81024283-fcb7-4c61-ab98-c8e076a9f6b8"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Cliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="1" width="114" height="20" uuid="06a74079-5c3c-42a7-9468-a73335b78cd4"/>
+				<textElement>
+					<font fontName="Arial"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Veterinario}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="46" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

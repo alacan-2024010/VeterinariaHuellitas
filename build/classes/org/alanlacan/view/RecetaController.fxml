@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="928.0" styleClass="anchorPane2" stylesheets="@../resource/VeterinariaCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.RecetaController">
+   <children>
+      <ImageView fitHeight="182.0" fitWidth="171.0" layoutX="84.0" layoutY="173.0" opacity="0.16">
+         <image>
+            <Image url="@../image/receta.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnRegresar" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar4">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="253.0" layoutY="14.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Recetas" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="8.0" layoutY="125.0" prefHeight="34.0" prefWidth="153.0" text="Dosis:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="125.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="173.0" prefHeight="34.0" prefWidth="153.0" text="Frecuencia:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="173.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="216.0" prefHeight="34.0" prefWidth="153.0" text="Duración:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="216.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" promptText="En Días" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="264.0" prefHeight="34.0" prefWidth="153.0" text="Indicaciones:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="264.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="309.0" prefHeight="34.0" prefWidth="153.0" text="Codigo Consulta:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="309.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="8.0" layoutY="358.0" prefHeight="34.0" prefWidth="153.0" text="Codigo Medicamento:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="169.0" layoutY="358.0" opacity="0.6" prefHeight="35.0" prefWidth="115.0" styleClass="input" />
+      <TableView layoutX="307.0" layoutY="155.0" prefHeight="237.0" prefWidth="607.0" styleClass="tableView">
+         <columns>
+            <TableColumn prefWidth="79.0" text="Codigo Receta" />
+            <TableColumn prefWidth="67.0" text="Dosis" />
+            <TableColumn prefWidth="101.0" text="Frecuencia" />
+            <TableColumn text="Duración" />
+            <TableColumn prefWidth="85.0" text="Indicaciones" />
+            <TableColumn prefWidth="85.0" text="Codigo Consulta" />
+            <TableColumn prefWidth="110.0" text="Codigo Medicamento" />
+         </columns>
+      </TableView>
+      <Label alignment="CENTER" layoutX="329.0" layoutY="112.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField alignment="CENTER" layoutX="538.0" layoutY="108.0" opacity="0.6" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <ImageView fitHeight="152.0" fitWidth="153.0" layoutX="769.0" layoutY="56.0">
+         <image>
+            <Image url="@../image/Perro.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="303.0" layoutY="430.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarEmpleado" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="484.0" layoutY="430.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarEmpleado" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="661.0" layoutY="430.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarEmpleado" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="125.0" layoutY="430.0" mnemonicParsing="false" prefHeight="56.0" prefWidth="143.0" styleClass="buttonAgendarEmpleado" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="111.0" fitWidth="115.0" layoutX="813.0" layoutY="403.0">
+         <image>
+            <Image url="@../image/RecetaVeterinaria.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="76.0" layoutX="28.0" layoutY="417.0">
+         <image>
+            <Image url="@../image/boligrafo.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

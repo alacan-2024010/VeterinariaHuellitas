@@ -1,0 +1,708 @@
+.textFieldLogin {
+    -fx-border-color: black;
+    -fx-border-width: 2;
+}
+
+.buttonOjo {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.buttonOjo:pressed {
+    -fx-background-color: white;
+    -fx-border-color: #78BAE7;
+    -fx-scale-x: 0.80;
+    -fx-scale-y: 0.80;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonAgendar {
+    -fx-background-color: #b5d2e6 ;
+    -fx-border-color: #73BBE8;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonAgendar:hover {
+    -fx-background-color: #A0C9E6;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonAgendar:pressed {
+    -fx-background-color: #89C0E6;
+    -fx-border-color: #78BAE7;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonAgendarCliente {
+    -fx-background-color: #9CCCDC ;
+    -fx-border-color: #73BBE8;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonAgendarCliente:hover {
+    -fx-background-color: #A0C9E6;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonAgendarCliente:pressed {
+    -fx-background-color: #89C0E6;
+    -fx-border-color: #78BAE7;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+
+.buttonAgendarProveedor {
+    -fx-background-color: #86dbd3 ;
+    -fx-border-color: #69d1c7;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonAgendarProveedor:hover {
+    -fx-background-color: #a6eddf;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonAgendarProveedor:pressed {
+    -fx-background-color: #9ef7e5;
+    -fx-border-color: #8ae6d3;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonAgendarVacuna {
+    -fx-background-color: #9FE7E6 ;
+    -fx-border-color: #91D7D6;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonAgendarVacuna:hover {
+    -fx-background-color: #a6eddf;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonAgendarVacuna:pressed {
+    -fx-background-color: #9ef7e5;
+    -fx-border-color: #8ae6d3;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonAgendarEmpleado {
+    -fx-background-color: #9CDCEA ;
+    -fx-border-color: #7DD8EC;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonAgendarEmpleado:hover {
+    -fx-background-color: #85D9EC;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonAgendarEmpleado:pressed {
+    -fx-background-color: #89C0E6;
+    -fx-border-color: #78BAE7;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+
+.buttonIngresar {
+    -fx-border-color: #ff9b00;
+    -fx-border-width: 3;
+    -fx-background-color: #f5ba60;
+}
+
+.buttonIngresar:hover {
+    -fx-background-color: #FFA726;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonIngresar:pressed {
+    -fx-background-color: #FF7E0B;
+    -fx-border-color: #FE7700;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonActualizar {
+    -fx-background-color: #deeceb;
+    -fx-border-color: #AA87EA;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-radius: 30;
+}
+
+.buttonActualizar:hover {
+    -fx-background-color: #B9A0DE;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonActualizar:pressed {
+    -fx-background-color: #C2A8EA;
+    -fx-border-color: #A281D5;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.anchorPane {
+    -fx-background-color: #e0e7e6;
+}
+
+.anchorPane1 {
+    -fx-background-color: #c4dadd;
+}
+
+.anchorPane2 {
+    -fx-background-color:  #E3F2FD;
+}
+
+.anchorPane3 {
+    -fx-background-color:   #cdf7ee;
+}
+
+.anchorPane4{
+   -fx-background-color:  #D5F0EC;
+}
+
+.anchorPane5{
+   -fx-background-color:  #D6F3FA;
+}
+
+.anchorPane6 {
+    -fx-background-color: #C3DFF0;
+}
+
+.anchorPane7 {
+    -fx-background-color:  #A1DAEE;
+}
+
+.input {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px; 
+}
+
+.input:focus {
+    -fx-background-color: lightblue;
+}
+
+.buttonBuscar:hover {
+    -fx-background-color: #A0C9E6;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonBuscar:pressed {
+    -fx-background-color: #89C0E6;
+    -fx-border-color: #78BAE7;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonBuscar2:hover {
+    -fx-background-color: #B9A0DE;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonBuscar2:pressed {
+    -fx-background-color: #C2A8EA;
+    -fx-border-color: #A281D5;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar {
+    -fx-background-color: #e0e7e6;
+}
+
+.buttonRegresar:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar1 {
+    -fx-background-color: #c4dadd;
+}
+
+.buttonRegresar1:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar1:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar2 {
+    -fx-background-color: #968aa9;
+}
+
+.buttonRegresar2:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar2:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar3 {
+    -fx-background-color: #E3F2FD;
+}
+
+.buttonRegresar3:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar3:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar4 {
+    -fx-background-color: transparent;
+}
+
+.buttonRegresar4:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar4:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar5 {
+    -fx-background-color: #cdf7ee;
+}
+
+.buttonRegresar5:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar5:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar6 {
+    -fx-background-color: #D5F0EC;
+}
+
+.buttonRegresar6:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar6:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar7 {
+    -fx-background-color: #D6F3FA;
+}
+
+.buttonRegresar7:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar7:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar8 {
+    -fx-background-color: #C3DFF0;
+}
+
+.buttonRegresar8:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar8:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar9 {
+    -fx-background-color: #A1DAEE;
+}
+
+.buttonRegresar9:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar9:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+.buttonRegresar10 {
+    -fx-background-color: #C5F78D;
+}
+
+.buttonRegresar10:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.buttonRegresar10:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+}
+
+
+.pane {
+    -fx-background-color: #C5F78D;
+}
+
+.titledPane {
+    -fx-background-color: white;
+}
+
+.titled-pane .title {
+    -fx-background-color: white;
+    -fx-border-color: #C5F78D;
+    -fx-text-fill: black;
+}
+
+.titled-pane .anchorPane {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-text-fill: black;
+}
+
+.buttonMenu {
+    -fx-background-color: white;
+    -fx-border-color: #C5F78D;
+    -fx-text-fill: black;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-effect: dropshadow(three-pass-box, transparent, 0, 0, 0, 0);
+    -fx-transition: all 0.3s ease-in-out;
+}
+
+.buttonMenu:hover {
+    -fx-translate-y: -5px; 
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0, 0, 4);
+}
+
+.buttonMenu:pressed {
+    -fx-border-color: #D9D9D9;
+    -fx-background-color: #C5F78D;
+    -fx-translate-y: 2px; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 3, 0, 0, 1);
+}
+
+.botonAceptar {
+    -fx-font-size: 13px;
+    -fx-padding: 6 14;
+    -fx-background-color: #a7d0e4;
+    -fx-text-fill: black;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-color: #24a9d7;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.botonAceptar:hover {
+    -fx-background-color: #d3e7f3;
+}
+
+.botonAceptar:pressed {
+    -fx-background-color: #8db8d9;
+}
+
+.botonAceptar:default {
+    -fx-effect: dropshadow(three-pass-box, rgba(150,200,255,0.6), 6, 0, 0, 0);
+}
+
+.tableView{
+    -fx-font-size: 10px;
+}
+
+.tableView1 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #9ac2c9;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView1 .column-header-background {
+    -fx-background-color: #9ac2c9;
+}
+
+.tableView1 .column-header, .tableView1 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView1 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView1 .table-row-cell:hover {
+    -fx-background-color: #d0ebf1;
+}
+
+.tableView1 .table-row-cell:selected {
+    -fx-background-color: #7bb8c1;
+    -fx-text-fill: white;
+}
+
+.tableView2 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #90caf9;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView2 .column-header-background {
+    -fx-background-color: #90caf9;
+}
+
+.tableView2 .column-header, .tableView2 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView2 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView2 .table-row-cell:hover {
+    -fx-background-color: #e3f2fd;
+}
+
+.tableView2 .table-row-cell:selected {
+    -fx-background-color: #42a5f5;
+    -fx-text-fill: white;
+}
+
+.tableView3 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #97e5d4;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView3 .column-header-background {
+    -fx-background-color: #97e5d4;
+}
+
+.tableView3 .column-header, .tableView3 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView3 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView3 .table-row-cell:hover {
+    -fx-background-color: #cdf7ee;
+}
+
+.tableView3 .table-row-cell:selected {
+    -fx-background-color: #44d2ae;
+    -fx-text-fill: white;
+}
+
+.tableView4 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #a6d6cc;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView4 .column-header-background {
+    -fx-background-color: #a6d6cc;
+}
+
+.tableView4 .column-header, .tableView4 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView4 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView4 .table-row-cell:hover {
+    -fx-background-color: #d5f0ec;
+}
+
+.tableView4 .table-row-cell:selected {
+    -fx-background-color: #4eb5a9;
+    -fx-text-fill: white;
+}
+
+.tableView5 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #a3d9e6;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView5 .column-header-background {
+    -fx-background-color: #a3d9e6;
+}
+
+.tableView5 .column-header, .tableView5 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView5 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView5 .table-row-cell:hover {
+    -fx-background-color: #d6f3fa;
+}
+
+.tableView5 .table-row-cell:selected {
+    -fx-background-color: #35bad8;
+    -fx-text-fill: white;
+}
+
+
+.tableView6 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #92c5e3;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView6 .column-header-background {
+    -fx-background-color: #92c5e3;
+}
+
+.tableView6 .column-header, .tableView6 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView6 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView6 .table-row-cell:hover {
+    -fx-background-color: #c3dff0;
+}
+
+.tableView6 .table-row-cell:selected {
+    -fx-background-color: #4695ce;
+    -fx-text-fill: white;
+}
+
+.tableView7 {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #7dc3e0;
+    -fx-border-width: 2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.tableView7 .column-header-background {
+    -fx-background-color: #7dc3e0;
+}
+
+.tableView7 .column-header, .tableView7 .filler {
+    -fx-background-color: transparent;
+}
+
+.tableView7 .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.tableView7 .table-row-cell:hover {
+    -fx-background-color: #a1daee;
+}
+
+.tableView7 .table-row-cell:selected {
+    -fx-background-color: #33a0c5;
+    -fx-text-fill: white;
+}
+
+
+.buttonSalir {
+    -fx-background-color: #C5F78D;
+    -fx-border-color: #C5F78D;
+    -fx-text-fill: black;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-effect: dropshadow(three-pass-box, transparent, 0, 0, 0, 0);
+    -fx-transition: all 0.3s ease-in-out;
+}
+
+.buttonSalir:hover {
+    -fx-translate-y: -5px; 
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0, 0, 4);
+}
+
+.buttonSalir:pressed {
+    -fx-border-color: #D9D9D9;
+    -fx-background-color: #C5F78D;
+    -fx-translate-y: 2px; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 3, 0, 0, 1);
+}
+
+
+

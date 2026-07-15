@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="499.0" prefWidth="693.0" style="-fx-background-color: white;" stylesheets="@../resource/VeterinariaHuellitasCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.MenuPrincipalController">
+   <children>
+      <ImageView fitHeight="360.0" fitWidth="693.0" layoutX="-2.0" layoutY="140.0" opacity="0.5">
+         <image>
+            <Image url="@../image/FondoVeterinaria.png" />
+         </image>
+      </ImageView>
+      <AnchorPane prefHeight="141.0" prefWidth="693.0" styleClass="pane">
+         <children>
+            <Label layoutX="23.0" layoutY="34.0" prefHeight="97.0" prefWidth="408.0" text="¡Bienvenido a nuestro espacio de cuidado y amor para tu mascota!" textFill="#030303" wrapText="true">
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="47.0" prefHeight="39.0" prefWidth="120.0" textFill="#030303">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="228.0" layoutY="3.0" prefHeight="39.0" prefWidth="120.0" textFill="#030303">
+               <font>
+                  <Font name="Arial Bold" size="12.0" />
+               </font>
+            </Label>
+            <Hyperlink fx:id="btnInstagram" layoutX="-6.0" layoutY="-10.0" onAction="#buttonRedesSociales" prefHeight="65.0" prefWidth="252.0" styleClass="link" text="Huellitas_Guatemala" textFill="#030303">
+               <font>
+                  <Font name="Arial Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="39.0" fitWidth="64.0">
+                     <image>
+                        <Image url="@../image/Instagram.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Hyperlink>
+            <Hyperlink fx:id="btnTikTok" layoutX="227.0" layoutY="-10.0" onAction="#buttonRedesSociales" prefHeight="65.0" prefWidth="203.0" styleClass="link" text="Huellitas_GT" textFill="#030303">
+               <font>
+                  <Font name="Arial Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="35.0" fitWidth="40.0">
+                     <image>
+                        <Image url="@../image/tikTok.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Hyperlink>
+            <Hyperlink fx:id="btnWhatsapp" layoutX="381.0" layoutY="-20.0" onAction="#buttonRedesSociales" prefHeight="85.0" prefWidth="170.0" styleClass="link" text="5831-9270" textFill="#030303">
+               <font>
+                  <Font name="Arial Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="45.0" fitWidth="52.0">
+                     <image>
+                        <Image url="@../image/WhatsApp.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Hyperlink>
+         </children>
+      </AnchorPane>
+      <Button fx:id="btnCliente" layoutX="14.0" layoutY="162.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Cliente">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="48.0">
+               <image>
+                  <Image url="@../image/Usuario.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnVeterinario" layoutX="185.0" layoutY="162.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Veterinario">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="40.0">
+               <image>
+                  <Image url="@../image/IconoVeterinario.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnProveedor" layoutX="354.0" layoutY="160.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Proveedor">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="45.0" fitWidth="47.0">
+               <image>
+                  <Image url="@../image/Proveedor.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnVacuna" layoutX="528.0" layoutY="160.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Vacuna">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="39.0" fitWidth="43.0">
+               <image>
+                  <Image url="@../image/Vacunas.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnEmpleado" alignment="CENTER" layoutX="14.0" layoutY="242.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Empleado">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="46.0" fitWidth="51.0">
+               <image>
+                  <Image url="@../image/Empleado.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnMascota" layoutX="185.0" layoutY="242.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Mascota">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="39.0" fitWidth="43.0">
+               <image>
+                  <Image url="@../image/Huellita.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnConsulta" layoutX="354.0" layoutY="242.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Consulta">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="47.0">
+               <image>
+                  <Image url="@../image/Consulta.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnTratamiento" alignment="CENTER" layoutX="528.0" layoutY="242.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Tratamiento">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="41.0" fitWidth="43.0">
+               <image>
+                  <Image url="@../image/herida.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnCita" alignment="CENTER" layoutX="14.0" layoutY="320.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Cita">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="45.0">
+               <image>
+                  <Image url="@../image/Cita.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnVacunacion" layoutX="185.0" layoutY="322.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Vacunación">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="34.0">
+               <image>
+                  <Image url="@../image/vacunacion-animal.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnMedicamento" layoutX="354.0" layoutY="322.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Medicamento">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="30.0">
+               <image>
+                  <Image url="@../image/MedicamentoVeterinaria.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnReceta" alignment="CENTER" layoutX="528.0" layoutY="322.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Receta">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="45.0" fitWidth="34.0">
+               <image>
+                  <Image url="@../image/receta.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnFactura" alignment="CENTER" layoutX="14.0" layoutY="404.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Factura">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="45.0" fitWidth="50.0">
+               <image>
+                  <Image url="@../image/cuenta.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnCompra" alignment="CENTER" layoutX="185.0" layoutY="404.0" mnemonicParsing="false" onAction="#buttonMenu" prefHeight="65.0" prefWidth="157.0" text="Compra">
+         <styleClass>
+            <String fx:value="buttonMenu" />
+            <String fx:value="buttonMenu-estilo" />
+         </styleClass>
+         <font>
+            <Font size="24.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="52.0" fitWidth="48.0">
+               <image>
+                  <Image url="@../image/Carrito%20de%20Compras.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label layoutX="96.0" layoutY="470.0" prefHeight="24.0" prefWidth="501.0" text="&quot;Cuidamos cada huellita con cariño y dedicación.&quot;" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnSalir" layoutX="436.0" layoutY="411.0" mnemonicParsing="false" onAction="#buttonSalir" prefHeight="50.0" prefWidth="185.0" styleClass="buttonSalir" text="Salir de Huellitas">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="338.0" fitWidth="350.0" layoutX="386.0" layoutY="-98.0">
+         <image>
+            <Image url="@../image/LOGO.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

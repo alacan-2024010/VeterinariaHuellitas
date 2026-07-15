@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="TreceavoReporte" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="be181b74-730d-4334-b9dd-1f554bb9ef4b">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="240"/>
+	<queryString>
+		<![CDATA[call sp_TreceavoReporte();]]>
+	</queryString>
+	<field name="Dosis" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Frecuencia" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Nombre Medicamento" class="java.lang.String"/>
+	<field name="Descripción" class="java.lang.String"/>
+	<field name="Nombre Veterinario" class="java.lang.String"/>
+	<background>
+		<band height="802">
+			<image>
+				<reportElement x="0" y="0" width="555" height="802" uuid="56470ea5-19f6-411e-b4fe-508fe0604983"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="81" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="102" splitType="Stretch">
+			<staticText>
+				<reportElement x="14" y="82" width="74" height="20" uuid="bd274020-e50d-47b1-a025-ef07fe3f1738"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Dosis]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="102" y="82" width="88" height="20" uuid="cf63aaf0-13f9-4845-a243-2c82b3848e88"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Frecuencia]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="200" y="82" width="127" height="20" uuid="648d4ac6-242c-47fb-ba36-271a2d6f08a8"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Medicamento]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="342" y="82" width="80" height="20" uuid="da99e53b-5acd-4ce0-a8d8-c82723c294a2"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Descripción]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="439" y="82" width="100" height="20" uuid="fd2f5898-0704-4aea-abcc-50482229b715"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Veterinario]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="21" splitType="Stretch">
+			<textField>
+				<reportElement x="14" y="0" width="74" height="20" uuid="5a05b482-8f1d-4501-a94a-54a31f0fd13f"/>
+				<textFieldExpression><![CDATA[$F{Dosis}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="102" y="0" width="88" height="20" uuid="1e66cf5a-529d-4dd0-9b23-44e4d6c547fb"/>
+				<textFieldExpression><![CDATA[$F{Frecuencia}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="200" y="0" width="127" height="20" uuid="05083477-8ac8-42ee-b04f-76dd5ae791d0"/>
+				<textFieldExpression><![CDATA[$F{Nombre Medicamento}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="342" y="0" width="80" height="20" uuid="a8d09b3b-df19-4988-8333-15e44cfb7d5e"/>
+				<textFieldExpression><![CDATA[$F{Descripción}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="439" y="0" width="116" height="20" uuid="ea76ebc4-322e-4a6e-949c-a7487a2ff8b2"/>
+				<textFieldExpression><![CDATA[$F{Nombre Veterinario}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

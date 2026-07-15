@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="CuartoReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b2714de8-cba7-48cf-aa4d-8a83fa511276">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[call sp_CuartoReporte();]]>
+	</queryString>
+	<field name="Nombre Cliente" class="java.lang.String"/>
+	<field name="Nombre Empleado" class="java.lang.String"/>
+	<field name="Fecha Emisión" class="java.sql.Date"/>
+	<field name="Total" class="java.math.BigDecimal">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="15140023-e4ba-4760-b14a-add61e26f0cb"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="52" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="149" splitType="Stretch">
+			<staticText>
+				<reportElement x="28" y="127" width="100" height="20" uuid="dc98f1df-702c-4550-b7f3-4cbde43f51e4"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Cliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="172" y="127" width="107" height="20" uuid="22d11df8-655c-47b7-a5df-7661a46a3bc7"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Empleado]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="328" y="129" width="100" height="20" uuid="fa2057f9-086a-4398-a6eb-da85bd1fc8c3"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fecha Emisión]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="476" y="129" width="71" height="20" uuid="19be15e3-d0ed-4827-a0e8-10d418716ab3"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Total]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField>
+				<reportElement x="28" y="0" width="100" height="20" uuid="f9c1ba9c-244c-40bd-a84f-b762edf30a60"/>
+				<textFieldExpression><![CDATA[$F{Nombre Cliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="172" y="0" width="107" height="20" uuid="ebdfc152-17a6-4a0e-af99-62806539c4fd"/>
+				<textFieldExpression><![CDATA[$F{Nombre Empleado}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="328" y="0" width="100" height="20" uuid="afaa8fdf-3544-43db-bd07-653574355b29"/>
+				<textFieldExpression><![CDATA[$F{Fecha Emisión}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="476" y="0" width="71" height="20" uuid="fa3967fd-ab73-497b-9707-43a273cf70fe"/>
+				<textFieldExpression><![CDATA[$F{Total}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

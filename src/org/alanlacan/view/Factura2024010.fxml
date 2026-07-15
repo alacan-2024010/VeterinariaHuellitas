@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="505.0" prefWidth="1059.0" styleClass="anchorPane5" stylesheets="@../resource/VeterinariaHuellitasCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.FacturaController">
+   <children>
+      <ImageView fitHeight="200.0" fitWidth="216.0" layoutX="120.0" layoutY="160.0" opacity="0.22">
+         <image>
+            <Image url="@../image/POS.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnRegresar" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar4">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="318.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Facturas" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="60.0" layoutY="132.0" prefHeight="34.0" prefWidth="121.0" text="Fecha de Emisión:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="60.0" layoutY="184.0" prefHeight="34.0" prefWidth="121.0" text="Total:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTotal" alignment="CENTER" layoutX="189.0" layoutY="183.0" opacity="0.7" prefHeight="35.0" prefWidth="171.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="60.0" layoutY="236.0" prefHeight="34.0" prefWidth="121.0" text="Método de pago:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="59.0" layoutY="287.0" prefHeight="34.0" prefWidth="121.0" text="Codigo Cliente:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoCliente" alignment="CENTER" layoutX="187.0" layoutY="287.0" opacity="0.7" prefHeight="35.0" prefWidth="171.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="59.0" layoutY="330.0" prefHeight="34.0" prefWidth="121.0" text="Codigo Empleado:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoEmpleado" alignment="CENTER" layoutX="187.0" layoutY="330.0" opacity="0.7" prefHeight="35.0" prefWidth="171.0" styleClass="input" />
+      <TableView fx:id="tblFactura" layoutX="450.0" layoutY="149.0" prefHeight="222.0" prefWidth="575.0">
+         <columns>
+            <TableColumn fx:id="colCodigoFactura" prefWidth="79.0" text="Codigo Factura" />
+            <TableColumn fx:id="colFechaEmision" prefWidth="103.0" text="Fecha Emisión" />
+            <TableColumn fx:id="colTotal" prefWidth="67.0" text="Total" />
+            <TableColumn fx:id="colMetodoPago" prefWidth="111.0" text="Método de Pago" />
+            <TableColumn fx:id="colCodigoCliente" prefWidth="89.0" text="Codigo Cliente" />
+            <TableColumn fx:id="colCodigoEmpleado" prefWidth="115.0" text="Codigo Empleado" />
+         </columns>
+         <styleClass>
+            <String fx:value="tableView" />
+            <String fx:value="tableView5" />
+         </styleClass>
+      </TableView>
+      <Label alignment="CENTER" layoutX="467.0" layoutY="101.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoFactura" alignment="CENTER" layoutX="676.0" layoutY="97.0" opacity="0.7" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <ImageView fitHeight="132.0" fitWidth="153.0" layoutX="878.0" layoutY="61.0">
+         <image>
+            <Image url="@../image/Perrito2.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="218.0" layoutY="417.0" mnemonicParsing="false" onAction="#buttonBuscar" prefHeight="66.0" prefWidth="153.0" styleClass="buttonAgregarEmpleado" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="41.0">
+               <image>
+                  <Image url="@../image/factura.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="407.0" layoutY="417.0" mnemonicParsing="false" onAction="#buttonEditarFactura" prefHeight="66.0" prefWidth="153.0" styleClass="buttonAgregarEmpleado" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="37.0" fitWidth="35.0">
+               <image>
+                  <Image url="@../image/Actualizar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="599.0" layoutY="417.0" mnemonicParsing="false" onAction="#buttonEliminarFactura" prefHeight="66.0" prefWidth="153.0" styleClass="buttonAgregarEmpleado" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="39.0">
+               <image>
+                  <Image url="@../image/Eliminar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="34.0" layoutY="417.0" mnemonicParsing="false" onAction="#buttonAgregarFactura" prefHeight="66.0" prefWidth="153.0" styleClass="buttonAgregarEmpleado" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="33.0" fitWidth="41.0">
+               <image>
+                  <Image url="@../image/metodo-de-pago.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="752.0" layoutY="89.0" mnemonicParsing="false" onAction="#buttonLimpiar" prefHeight="47.0" prefWidth="131.0" styleClass="buttonAgregarEmpleado" text="Limpiar" textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="25.0" fitWidth="24.0">
+               <image>
+                  <Image url="@../image/goma-de-borrar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fitHeight="95.0" fitWidth="97.0" layoutX="954.0" layoutY="396.0">
+         <image>
+            <Image url="@../image/cuenta.png" />
+         </image>
+      </ImageView>
+      <ComboBox fx:id="cmbMetodoPago" layoutX="189.0" layoutY="230.0" opacity="0.7" prefHeight="16.0" prefWidth="171.0">
+         <styleClass>
+            <String fx:value="input" />
+            <String fx:value="combo-box" />
+         </styleClass>
+      </ComboBox>
+      <DatePicker fx:id="dateTimePicker" layoutX="189.0" layoutY="126.0" opacity="0.7" prefHeight="36.0" prefWidth="171.0" styleClass="input" />
+      <Button fx:id="btnReporte" layoutX="783.0" layoutY="417.0" mnemonicParsing="false" onAction="#imprimirReporte" prefHeight="66.0" prefWidth="153.0" styleClass="buttonAgregarEmpleado" text="Imprimir" textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="37.0" fitWidth="41.0">
+               <image>
+                  <Image url="@../image/impresora.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

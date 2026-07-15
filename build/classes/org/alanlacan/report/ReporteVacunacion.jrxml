@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteVacunacion" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="ee67c348-2964-4782-b765-4f28edf163e8">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="603"/>
+	<queryString>
+		<![CDATA[call sp_SegundoReporte();]]>
+	</queryString>
+	<field name="Vacuna" class="java.lang.String"/>
+	<field name="Fecha de Vacunación" class="java.sql.Date"/>
+	<field name="Veterinario" class="java.lang.String"/>
+	<field name="Mascota" class="java.lang.String"/>
+	<field name="Cliente" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="5a4619de-1b22-4ada-97b9-d42ef343ac54"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="53" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="53" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="182" splitType="Stretch">
+			<staticText>
+				<reportElement x="20" y="154" width="62" height="20" uuid="ead11a2a-e1f7-4c4d-a943-95740bd55fd6"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Vacuna]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="126" y="154" width="111" height="20" uuid="25360f3d-3a65-4aaa-bbb0-97040e109953"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fecha de Vacunación]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="267" y="154" width="82" height="20" uuid="f54d70a6-d1c6-4259-beb8-163ccc786d66"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Veterinario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="377" y="154" width="64" height="20" uuid="a0964abc-d5b2-4a4e-84fd-1c0d3356836d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="472" y="154" width="74" height="20" uuid="04d57259-fa44-460f-a075-e58e47c8b35a"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Cliente]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField>
+				<reportElement x="20" y="0" width="62" height="20" uuid="62bf1546-2515-4df6-bfc7-b4634aa43131"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Vacuna}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="126" y="0" width="100" height="20" uuid="fd290b38-5250-457e-b589-abb73c4fd31b"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Fecha de Vacunación}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="267" y="0" width="82" height="20" uuid="6056192b-2bac-49fb-b71f-1c597f222c46"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Veterinario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="377" y="0" width="67" height="20" uuid="f4c527ac-6af3-457b-a2fb-b9f0f2177a20"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="472" y="0" width="74" height="20" uuid="f5064b9b-b957-495d-9dfb-b31314d7660d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Cliente}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="21" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

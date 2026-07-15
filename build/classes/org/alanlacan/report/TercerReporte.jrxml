@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="TercerReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="29d4e85b-d613-43a7-91a6-1df98f842015">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[call sp_TercerReporte();]]>
+	</queryString>
+	<field name="Nombre Medicamento" class="java.lang.String"/>
+	<field name="Nombre Veterinario" class="java.lang.String"/>
+	<field name="Codigo Consulta" class="java.lang.Integer"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="2af04f25-e6e7-4f5a-b51a-75c211e468ef"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="71" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="136" splitType="Stretch">
+			<staticText>
+				<reportElement x="52" y="116" width="134" height="20" uuid="d486b110-614b-4dd7-8ec4-a650bfcc7d57"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Medicamento]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="242" y="116" width="123" height="20" uuid="ac3b622d-b3ad-46d3-9026-e79f1b8323f6"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Veterinario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="431" y="116" width="100" height="20" uuid="2880a33e-d849-4ecd-9b89-5c4124c22c5f"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Codigo Consulta]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField>
+				<reportElement x="52" y="0" width="134" height="20" uuid="3a248a5d-c47c-400d-a400-36fbbc207733"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nombre Medicamento}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="242" y="0" width="123" height="20" uuid="5c11e713-9cad-44d1-9789-47b2ccfe0e05"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nombre Veterinario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="431" y="0" width="100" height="20" uuid="5d253bb8-53ca-4253-b1be-99fbe2af935e"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Codigo Consulta}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

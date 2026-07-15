@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="NovenoReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="6360bccf-cf8c-47f1-a251-2a4f9b4e72d5">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[call sp_NovenoReporte();]]>
+	</queryString>
+	<field name="Nombre Cliente" class="java.lang.String"/>
+	<field name="Nombre Mascota" class="java.lang.String"/>
+	<field name="Nombre Veterinario" class="java.lang.String"/>
+	<field name="Estado" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="0f9866b4-1ab8-4391-a556-e0e71b820dfd"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="124" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="123" splitType="Stretch">
+			<staticText>
+				<reportElement x="45" y="103" width="100" height="20" uuid="3cf88245-6f18-4917-819c-f027e02ed80a"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Cliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="181" y="103" width="100" height="20" uuid="4ac1b730-3de4-428c-b792-08f84164fef8"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="321" y="103" width="113" height="20" uuid="9abb2758-43d0-4b94-b743-3e54e37a7989"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Veterinario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="461" y="103" width="79" height="20" uuid="c43d83f9-dae1-4ed0-8328-0dfa324d0c3a"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Estado]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="25" splitType="Stretch">
+			<textField>
+				<reportElement x="45" y="0" width="100" height="20" uuid="53d348ad-37dc-4101-b47b-b1eeb03b0eea"/>
+				<textFieldExpression><![CDATA[$F{Nombre Cliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="181" y="0" width="100" height="20" uuid="472b3ca5-1993-47e2-9d2f-f846e5130df4"/>
+				<textFieldExpression><![CDATA[$F{Nombre Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="321" y="0" width="113" height="20" uuid="04a51a1a-9fc2-43b4-b72a-8a845b8fe636"/>
+				<textFieldExpression><![CDATA[$F{Nombre Veterinario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="461" y="0" width="79" height="20" uuid="b9e2084b-4cf3-48a0-b8ae-3eec1e0334cc"/>
+				<textFieldExpression><![CDATA[$F{Estado}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

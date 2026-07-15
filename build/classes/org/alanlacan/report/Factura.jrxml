@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Factura" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="1e85eb26-58d3-48ad-a01d-691138a16e2a">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="257"/>
+	<parameter name="hojaMembretada" class="java.io.InputStream"/>
+	<parameter name="codigoF" class="java.lang.Integer"/>
+	<parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+		<defaultValueExpression><![CDATA["C:\\Users\\Francisco\\Documents\\NetBeansProjects\\VeterinariaHuellitas\\src\\org\\alanlacan\\report\\"]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[call sp_BuscarFacturas($P{codigoF});]]>
+	</queryString>
+	<field name="codigoFactura" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="fechaEmision" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="total" class="java.math.BigDecimal">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="metodoPago" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="codigoCliente" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="codigoEmpleado" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="752">
+			<image scaleImage="RetainShape">
+				<reportElement x="0" y="0" width="572" height="752" uuid="c46b4389-ff65-4680-ba3e-a3e3f1c4550f"/>
+				<imageExpression><![CDATA[$P{hojaMembretada}]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<pageHeader>
+		<band height="167"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="158" splitType="Stretch">
+			<staticText>
+				<reportElement x="151" y="106" width="306" height="39" forecolor="#000000" uuid="8936b5ac-63c4-4450-9c01-69d6b6d6d97e"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" size="28" isBold="true" isStrikeThrough="false"/>
+				</textElement>
+				<text><![CDATA[Detalle de tu Factura]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="112" splitType="Stretch">
+			<textField>
+				<reportElement x="331" y="2" width="116" height="20" uuid="55f03b1b-97a3-4e6c-9694-091c5c419c9f"/>
+				<textElement>
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{codigoFactura}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="331" y="22" width="116" height="20" uuid="96e246e4-c842-401e-85d1-7f4e3fbb86bb"/>
+				<textElement>
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{fechaEmision}]]></textFieldExpression>
+			</textField>
+			<textField pattern="">
+				<reportElement x="331" y="63" width="116" height="20" uuid="e9f0a474-cde4-4f48-a4bd-d193645a2a53"/>
+				<textElement>
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{total}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="331" y="42" width="116" height="20" uuid="bdc1e0f2-60ff-4873-ba56-7d77de4020d2"/>
+				<textElement>
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{metodoPago}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="181" y="0" width="95" height="20" uuid="d04da447-eeda-4d90-ad90-f3891eb71c6c"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Codigo Factura:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="181" y="22" width="95" height="20" uuid="7cb0183e-85ad-41ba-9062-61651333d17a"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fecha Emisión:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="181" y="62" width="95" height="20" uuid="79dfd222-7c41-4b7c-b6c7-3ee656f4bfc9"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Total a Pagar:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="181" y="41" width="95" height="20" uuid="26a33270-3807-465b-a67a-f7c8d0348a7d"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Método Pago:]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="111" width="572" height="1" uuid="55855029-502d-49ee-9230-7838b5bebde9"/>
+			</line>
+			<line>
+				<reportElement x="181" y="62" width="266" height="1" uuid="6bc200c5-94ae-446b-bb1b-c36a88a90b05"/>
+			</line>
+		</band>
+	</detail>
+	<summary>
+		<band height="142">
+			<subreport>
+				<reportElement x="1" y="0" width="285" height="142" uuid="2dc19df5-3296-410b-853b-f64c6be2e6f2"/>
+				<subreportParameter name="codigoC">
+					<subreportParameterExpression><![CDATA[$P{codigoF}]]></subreportParameterExpression>
+				</subreportParameter>
+				<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+				<subreportExpression><![CDATA[$P{SUBREPORT_DIR} + "SubReporte1.jasper"]]></subreportExpression>
+			</subreport>
+			<subreport>
+				<reportElement x="306" y="0" width="266" height="142" uuid="59c89648-1e9f-4958-8ca3-43d574b5128e"/>
+				<subreportParameter name="codigoE">
+					<subreportParameterExpression><![CDATA[$P{codigoF}]]></subreportParameterExpression>
+				</subreportParameter>
+				<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+				<subreportExpression><![CDATA[$P{SUBREPORT_DIR} + "SubReporte2.jasper"]]></subreportExpression>
+			</subreport>
+			<line>
+				<reportElement x="296" y="0" width="1" height="142" uuid="2c505c84-8969-4aa7-b25f-7533dff714d0"/>
+			</line>
+			<line>
+				<reportElement x="0" y="141" width="572" height="1" uuid="a893bcf0-a536-4ccf-8506-b4b3975736a0"/>
+			</line>
+		</band>
+	</summary>
+</jasperReport>

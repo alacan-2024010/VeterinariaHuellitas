@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="568.0" prefWidth="1347.0" styleClass="anchorPane5" stylesheets="@../resource/VeterinariaHuellitasCss.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.alanlacan.controller.ConsultaController">
+   <children>
+      <ImageView fitHeight="200.0" fitWidth="200.0" layoutX="46.0" layoutY="198.0" opacity="0.16">
+         <image>
+            <Image url="@../image/Consulta.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnRegresar" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#buttonRegresar" prefHeight="58.0" prefWidth="64.0" styleClass="buttonRegresar4">
+         <graphic>
+            <ImageView fitHeight="67.0" fitWidth="68.0">
+               <image>
+                  <Image url="@../image/regresar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="462.0" layoutY="15.0" prefHeight="74.0" prefWidth="423.0" text="Gestión de Consultas" textFill="#030303">
+         <font>
+            <Font name="Stencil" size="28.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="20.0" layoutY="159.0" prefHeight="47.0" prefWidth="84.0" text="Fecha de la Consulta:" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="12.0" layoutY="215.0" prefHeight="34.0" prefWidth="84.0" text="Motivo:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtMotivo" alignment="CENTER" layoutX="114.0" layoutY="214.0" opacity="0.6" prefHeight="36.0" prefWidth="163.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="14.0" layoutY="256.0" prefHeight="34.0" prefWidth="84.0" text="Diagnostico:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtDiagnostico" alignment="CENTER" layoutX="114.0" layoutY="255.0" opacity="0.6" prefHeight="36.0" prefWidth="163.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="12.0" layoutY="301.0" prefHeight="34.0" prefWidth="99.0" text="Observaciones:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtObservaciones" alignment="CENTER" layoutX="114.0" layoutY="300.0" opacity="0.6" prefHeight="36.0" prefWidth="163.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="14.0" layoutY="338.0" prefHeight="47.0" prefWidth="84.0" text="Codigo de la Mascota:" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoMascota" alignment="CENTER" layoutX="114.0" layoutY="344.0" opacity="0.6" prefHeight="36.0" prefWidth="163.0" styleClass="input" />
+      <Label alignment="CENTER" layoutX="14.0" layoutY="383.0" prefHeight="47.0" prefWidth="84.0" text="Codigo del Veterinario:" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoVeterinario" alignment="CENTER" layoutX="114.0" layoutY="389.0" opacity="0.6" prefHeight="36.0" prefWidth="163.0" styleClass="input" />
+      <TableView fx:id="tblConsulta" layoutX="302.0" layoutY="159.0" prefHeight="277.0" prefWidth="1023.0">
+         <columns>
+            <TableColumn fx:id="colCodigoConsulta" prefWidth="88.0" text="Codigo  Consulta" />
+            <TableColumn fx:id="colFechaConsulta" prefWidth="119.0" text="Fecha " />
+            <TableColumn fx:id="colMotivo" prefWidth="187.0" text="Motivo" />
+            <TableColumn fx:id="colDiagnostico" prefWidth="211.0" text="Diagnostico" />
+            <TableColumn fx:id="colObservaciones" prefWidth="286.0" text="Observaciones" />
+            <TableColumn fx:id="colCodigoMascota" prefWidth="56.0" text="Mascota" />
+            <TableColumn fx:id="colCodigoVeterinario" prefWidth="75.0" text="Veterinario" />
+         </columns>
+         <styleClass>
+            <String fx:value="tableView" />
+            <String fx:value="tableView5" />
+         </styleClass>
+      </TableView>
+      <Label alignment="CENTER" layoutX="596.0" layoutY="114.0" prefHeight="27.0" prefWidth="209.0" text="Ingrese el código a gestionar:" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoConsulta" alignment="CENTER" layoutX="805.0" layoutY="110.0" opacity="0.6" prefHeight="35.0" prefWidth="62.0" promptText="Ej.1" styleClass="input" />
+      <Button layoutX="493.0" layoutY="474.0" mnemonicParsing="false" onAction="#buttonBuscar" prefHeight="64.0" prefWidth="155.0" styleClass="buttonAgregarEmpleado" text="Mostrar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="42.0" fitWidth="40.0">
+               <image>
+                  <Image url="@../image/consultaVet.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="697.0" layoutY="475.0" mnemonicParsing="false" onAction="#buttonEditarConsulta" prefHeight="63.0" prefWidth="155.0" styleClass="buttonAgregarEmpleado" text="Editar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="41.0" fitWidth="42.0">
+               <image>
+                  <Image url="@../image/Actualizar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="902.0" layoutY="475.0" mnemonicParsing="false" onAction="#buttonEliminarConsulta" prefHeight="63.0" prefWidth="155.0" styleClass="buttonAgregarEmpleado" text="Eliminar " textAlignment="CENTER" textFill="#030303">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="38.0">
+               <image>
+                  <Image url="@../image/Eliminar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="290.0" layoutY="475.0" mnemonicParsing="false" onAction="#buttonAgregarConsulta" prefHeight="63.0" prefWidth="155.0" styleClass="buttonAgregarEmpleado" text="Agregar " textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="39.0">
+               <image>
+                  <Image url="@../image/huellas-de-garras.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fitHeight="117.0" fitWidth="176.0" layoutX="1157.0" layoutY="80.0">
+         <image>
+            <Image url="@../image/Perrito2.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="136.0" fitWidth="137.0" layoutX="1196.0" layoutY="440.0">
+         <image>
+            <Image url="@../image/Vacuna%203.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="157.0" fitWidth="106.0" layoutX="40.0" layoutY="419.0">
+         <image>
+            <Image url="@../image/Kit.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="918.0" layoutY="101.0" mnemonicParsing="false" onAction="#buttonLimpiar" prefHeight="36.0" prefWidth="137.0" styleClass="buttonAgregarEmpleado" text="Limpiar" textAlignment="CENTER" textFill="#030303" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="27.0" fitWidth="25.0">
+               <image>
+                  <Image url="@../image/goma-de-borrar.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <DatePicker fx:id="dateTimePicker" layoutX="114.0" layoutY="159.0" opacity="0.7" prefHeight="21.0" prefWidth="163.0" styleClass="input" />
+   </children>
+</AnchorPane>

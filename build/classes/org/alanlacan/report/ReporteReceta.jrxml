@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteReceta" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b62d6ca2-1b1e-4044-8d2c-f19ec1ab478f">
+	<property name="ireport.zoom" value="1.210000000000002"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="476"/>
+	<queryString>
+		<![CDATA[call sp_PrimerReporte();]]>
+	</queryString>
+	<field name="Nombre medicamento" class="java.lang.String"/>
+	<field name="Dosis" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Duracion Días" class="java.lang.Integer"/>
+	<field name="Nombre Mascota" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="7e6284d7-1d79-4656-b2ff-1efe982a1e2a"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="38" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="87" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="170" splitType="Stretch">
+			<staticText>
+				<reportElement x="64" y="132" width="94" height="27" uuid="0d4e2fb0-45c2-4387-af7a-700233b1936b"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Medicamento]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="215" y="139" width="59" height="20" uuid="2ca0fd67-4496-4a8c-ab90-831098461d35"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Dosis]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="333" y="139" width="69" height="20" uuid="917cdf40-e3cc-4cdf-af43-5a5e3cc458bc"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Duración Días]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="449" y="139" width="123" height="20" uuid="fa96f9d4-c339-4f45-8285-7dc7692923ab"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Mascota]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="24" splitType="Stretch">
+			<textField>
+				<reportElement x="64" y="0" width="94" height="20" uuid="4bebf654-f185-41f6-99e2-f328c56f3a92"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nombre medicamento}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="215" y="0" width="59" height="20" uuid="5c3d8726-04fa-4f5a-90c9-3790e8b4d786"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Dosis}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="449" y="0" width="123" height="20" uuid="7322fed6-4648-45bd-9de3-303c63de671d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nombre Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="333" y="0" width="69" height="20" uuid="c0d421c0-c087-4edd-b82a-9dadcc1b5f2f"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Duracion Días}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

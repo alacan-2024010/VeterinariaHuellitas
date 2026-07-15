@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="OnceavoReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f6e20f5e-c076-4c7b-b653-6c73a0cf8cf1">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="760"/>
+	<queryString>
+		<![CDATA[call sp_OnceavoReporte();]]>
+	</queryString>
+	<field name="Fecha Aplicacion" class="java.sql.Date"/>
+	<field name="Nombre Mascota" class="java.lang.String"/>
+	<field name="Nombre Vacuna" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="b5a3aca1-53e2-42a2-9ebe-46e9e429ac82"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="96" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="105" splitType="Stretch">
+			<staticText>
+				<reportElement x="67" y="85" width="111" height="20" uuid="4fcd13d3-71f8-4c79-bbd5-58b1416505ae"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fecha Aplicacion]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="257" y="85" width="100" height="20" uuid="7f1208c5-44c1-45a5-acdf-0851acf5c416"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="423" y="85" width="100" height="20" uuid="b70a05a8-28d1-4c36-a7b0-d236e45efb8a"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Vacuna]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField>
+				<reportElement x="67" y="0" width="111" height="20" uuid="bb5a664a-64e9-4c61-af7d-23645a52e4de"/>
+				<textFieldExpression><![CDATA[$F{Fecha Aplicacion}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="257" y="0" width="100" height="20" uuid="930f3387-40f5-4b9e-ab61-b0942224c2af"/>
+				<textFieldExpression><![CDATA[$F{Nombre Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="423" y="0" width="100" height="20" uuid="ed4fca98-b1ac-4889-81dd-6da35403864e"/>
+				<textFieldExpression><![CDATA[$F{Nombre Vacuna}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

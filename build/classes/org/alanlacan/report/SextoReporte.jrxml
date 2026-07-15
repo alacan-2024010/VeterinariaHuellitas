@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="SextoReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="dd3512d4-ace1-4123-bd0d-d0c23e318efd">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[call sp_SextoReporte();]]>
+	</queryString>
+	<field name="Nombre Mascota" class="java.lang.String"/>
+	<field name="Nombre Veterinario" class="java.lang.String"/>
+	<field name="Nombre Vacuna" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="bae1018d-05ce-4bff-9435-c0dd48918214"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="37" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="144" splitType="Stretch">
+			<staticText>
+				<reportElement x="59" y="124" width="100" height="20" uuid="1ed02420-dc29-4592-b8e2-16cd7926c719"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="218" y="124" width="114" height="20" uuid="3a02fdaa-bcb5-4ae2-a6f5-676518621fea"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Veterinario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="394" y="124" width="100" height="20" uuid="24c14912-1ac7-44dd-9487-b1ba47490384"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Vacuna]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="27" splitType="Stretch">
+			<textField>
+				<reportElement x="59" y="0" width="100" height="20" uuid="ffe65697-b7dd-4591-a831-9b41ba387a48"/>
+				<textFieldExpression><![CDATA[$F{Nombre Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="218" y="0" width="114" height="20" uuid="3f720459-522c-4dd2-99bb-94ec09af8c96"/>
+				<textFieldExpression><![CDATA[$F{Nombre Veterinario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="394" y="0" width="100" height="20" uuid="b76d5191-e312-404c-b118-68a1fb447728"/>
+				<textFieldExpression><![CDATA[$F{Nombre Vacuna}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>

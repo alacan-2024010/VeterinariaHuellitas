@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="DoceavoReporte" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="9d78302a-52e6-459f-8503-c1318bd9255e">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="596"/>
+	<queryString>
+		<![CDATA[call sp_DoceavoReporte();]]>
+	</queryString>
+	<field name="Codigo Consulta" class="java.lang.Integer"/>
+	<field name="Fecha Consulta" class="java.sql.Timestamp"/>
+	<field name="Nombre Mascota" class="java.lang.String"/>
+	<field name="Nombre Cliente" class="java.lang.String"/>
+	<field name="Nombre Veterinario" class="java.lang.String"/>
+	<background>
+		<band height="752">
+			<image>
+				<reportElement x="0" y="0" width="572" height="752" uuid="15d2189e-c70d-41f8-9369-3fd831456020"/>
+				<imageExpression><![CDATA["image\\HojaMembretada.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="92" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="111" splitType="Stretch">
+			<staticText>
+				<reportElement x="10" y="91" width="100" height="20" uuid="dbefb34b-ec1a-4429-a3e4-cd2f3afbd729"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Codigo Consulta]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="125" y="91" width="100" height="20" uuid="a34d4ab5-10c0-4d2a-bd77-f23151507a81"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fecha Consulta]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="242" y="91" width="100" height="20" uuid="1b07fb3d-26c8-47f6-a863-7455fe034f25"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Mascota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="361" y="91" width="100" height="20" uuid="ed915345-03c7-4528-91e9-cc71b3876bdc"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Cliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="465" y="91" width="107" height="20" uuid="6d8baeb1-fa54-421c-afa6-1f777ed5f503"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre Veterinario]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="125" y="0" width="100" height="20" uuid="446680c4-d475-4ff1-869a-054ffa31384b"/>
+				<textFieldExpression><![CDATA[$F{Fecha Consulta}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="242" y="0" width="100" height="20" uuid="0c90cb9a-c9a8-47a7-9bca-73bbe5de64db"/>
+				<textFieldExpression><![CDATA[$F{Nombre Mascota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="465" y="0" width="94" height="20" uuid="bf17ae2f-7d64-4990-b4fe-0db27712a927"/>
+				<textFieldExpression><![CDATA[$F{Nombre Veterinario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="361" y="0" width="100" height="20" uuid="e6a00785-fd86-4421-b190-5266485cdb74"/>
+				<textFieldExpression><![CDATA[$F{Nombre Cliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="10" y="0" width="100" height="20" uuid="03e4f9d3-68a3-4352-9fc7-06967a66d779"/>
+				<textFieldExpression><![CDATA[$F{Codigo Consulta}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>
